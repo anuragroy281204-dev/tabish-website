@@ -1,0 +1,7 @@
+# Never apply line-ending conversion to media
+*.mp4  binary
+*.webp binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.pdf  binary

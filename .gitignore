@@ -1,0 +1,19 @@
+# Local backup of the original 171 MB single-file build (exceeds GitHub's 100 MB limit)
+backup/
+
+# Dependencies / build output
+node_modules/
+.vercel/
+
+# Secrets
+.env
+.env.*
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.swp
+.vscode/
+.idea/
